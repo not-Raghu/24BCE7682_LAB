@@ -1,0 +1,50 @@
+<html>
+<head>
+  <title>Student Registration Form</title>
+</head>
+<body>
+
+  <form action="#">
+    <fieldset>
+      <legend>Personal Details</legend>
+
+      <label for="name">Name:</label><br>
+      <input type="text"  placeholder="john doe"><br><br>
+
+      <label for="email">Email:</label><br>
+      <input type="email" placeholder="example@example.com"><br><br>
+
+      <label for="age">Age:</label><br>
+      <input type="number" id="age"  placeholder="34"><br><br>
+
+      <label>Gender:</label><br>
+      <input type="radio" name="gender" value="male">
+      <label for="male">Male</label><br>
+      <input type="radio" name="gender" value="female">
+      <label for="female">Female</label><br>
+      <input type="radio" name="gender" value="other">
+      <label for="other">Other</label><br><br>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend>Academic Preferences</legend>
+
+      <label for="subject">Favourite Subject:</label><br>
+      <select id="subject" name="subject" required>
+        <option value="" disabled selected>-- Select a Subject --</option>
+        <option value="mathematics">Mathematics</option>
+        <option value="science">Science</option>
+        <option value="computer_science">Computer Science</option>
+      </select><br><br>
+    </fieldset>
+
+    <br>
+
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+  </form>
+
+</body>
+</html>
