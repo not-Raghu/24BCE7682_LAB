@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>advanced css and js</title>
+    <link rel="stylesheet" href="styles.css">  
+</head>
+<body>
+    <main class="container" aria-label="Expandable image gallery">
+        <button class="panel active" style="--panel-image: url('./assets/img1.jpg')" >
+            <h3>Nice mountains</h3>
+        </button>
+        <button class="panel" style="--panel-image: url('./assets/img2.jpg')" >
+            <h3>Beautiful Puddle</h3>
+        </button>
+
+        <button class="panel" style="--panel-image: url('./assets/img3.jpg')" >
+            <h3>Water buck</h3>
+        </button>
+
+        <button class="panel" style="--panel-image: url('./assets/img4.jpg')" >
+            <h3>Tall trees</h3>
+        </button>
+
+        <button class="panel" style="--panel-image: url('./assets/img5.jpg')" >
+            <h3>Plastic cover</h3>
+        </button>
+
+  </main>
+ 
+    <script>
+            const panels = document.querySelectorAll('.panel');
+
+            panels.forEach(panel => {
+                panel.addEventListener('click',()=>{
+                    removeActiveClass()
+                    panel.classList.add('active')
+                })
+            });
+            
+            function removeActiveClass(){
+                panels.forEach(panel => {
+                    panel.classList.remove('active')
+                })
+            }
+    </script>
+</body>
+</html>

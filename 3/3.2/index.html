@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>loading card</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+    <body>
+    <main class="card">
+        <div class="card-header animated-bg" id="header"></div>
+
+        <div class="card-content">
+
+        <h2 class="card-title animated-bg animated-bg-text" id="title"></h2>
+
+        <p class="card-excerpt">
+            <span class="animated-bg animated-bg-text" id="excerpt"></span>
+        </p>
+
+        <div class="author">
+            
+            <div class="profile-img animated-bg" id="profile_img"></div>
+            <div class="author-info">
+            <strong class="animated-bg animated-bg-text" id="name"></strong>
+            <small class="animated-bg animated-bg-text" id="date"></small>
+            </div>
+        </div>
+
+        </div>
+    </main>
+
+    <script>
+        const header = document.getElementById('header');
+        const title = document.getElementById('title');
+        const excerpt = document.getElementById('excerpt');
+        const profileImg = document.getElementById('profile_img');
+        const name = document.getElementById('name');
+        const date = document.getElementById('date');
+
+        const animatedBgs = document.querySelectorAll('.animated-bg');
+        const animatedBgTexts = document.querySelectorAll('.animated-bg-text');
+
+        setTimeout(getData, 1500);
+
+        function getData() {
+            header.innerHTML = '<img src="./assets/dawg.jpg" alt="Dog">';
+            title.textContent = 'The Dawg loves fresh air';
+            excerpt.textContent = 'This dog is beautiful and you cant deny it.';
+            profileImg.innerHTML = '<img src="./assets/dog_dp.jpg"  >';
+            name.textContent = 'Dawg boss';
+            date.textContent = '19 dec 2026';
+
+            animatedBgs.forEach((element) => {
+                element.classList.remove('animated-bg');
+            });
+
+            animatedBgTexts.forEach((element) => {
+                element.classList.remove('animated-bg-text');
+            });
+        }
+
+    </script>
+    </body>
+</html>
